@@ -1,0 +1,330 @@
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rerace Performance | Mass Damper Systems</title>
+    <meta
+      name="description"
+      content="Rerace Performance Mass Damper systems for MTB, motorcycles, and performance cars."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Rerace Performance home">
+        <span class="brand-logo">
+          <img src="assets/rerace-logo.jpg" alt="Rerace Performance logo" />
+        </span>
+        <span>
+          <strong>Rerace</strong>
+          <small>Performance</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#systems">Systems</a>
+        <a href="#products">Shop</a>
+        <a href="#motorcycle">Motorcycle</a>
+        <a href="#technology">Technology</a>
+        <a href="#admin">Admin</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+      <button class="icon-button cart-toggle" type="button" aria-label="Open cart">
+        <span class="cart-symbol" aria-hidden="true"></span>
+        <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/mtb-promo-rider.png" alt="" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Headset Mass Damper</p>
+          <h1>Control Every Impact</h1>
+          <p>
+            Focus on the ride with a vibration control system engineered to reduce
+            high-frequency chatter, improve stability, and keep the bike composed
+            through rough terrain.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#products">Shop MTB System</a>
+            <a class="button secondary" href="#fitment">Find Fitment</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Product highlights">
+        <div>
+          <strong>3</strong>
+          <span>Vehicle platforms</span>
+        </div>
+        <div>
+          <strong>CNC</strong>
+          <span>Machined mounting hardware</span>
+        </div>
+        <div>
+          <strong>Carbon</strong>
+          <span>Performance shell construction</span>
+        </div>
+        <div>
+          <strong>Fitment</strong>
+          <span>Platform-specific specification</span>
+        </div>
+      </section>
+
+      <section id="systems" class="section systems">
+        <div class="section-heading">
+          <p class="eyebrow">Vehicle Platforms</p>
+          <h2>One damping philosophy, three tuned systems.</h2>
+        </div>
+        <div class="system-grid">
+          <article class="system-card active">
+            <span class="system-tag">Available now</span>
+            <h3>MTB Mass Damper</h3>
+            <p>Compact bar-mounted system for trail, enduro, and downhill bikes.</p>
+          </article>
+          <article class="system-card">
+            <span class="system-tag red">Preorder</span>
+            <h3>Motorcycle Mass Damper</h3>
+            <p>Engineered for maximum control, high-speed stability, and adjustable damping.</p>
+          </article>
+          <article class="system-card">
+            <span class="system-tag">Custom build</span>
+            <h3>Automotive Mass Damper</h3>
+            <p>Custom tuned packages for chassis balance, grip, and vibration control.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="products" class="section shop-layout">
+        <div class="product-gallery">
+          <img class="gallery-main" src="assets/mtb-damper-side.png" alt="Rerace MTB Mass Damper side view" />
+          <div class="thumbnail-row">
+            <button class="thumb active" data-image="assets/mtb-damper-side.png" aria-label="Show side view">
+              <img src="assets/mtb-damper-side.png" alt="" />
+            </button>
+            <button class="thumb" data-image="assets/mtb-damper-front.png" aria-label="Show front view">
+              <img src="assets/mtb-damper-front.png" alt="" />
+            </button>
+            <button class="thumb" data-image="assets/mtb-installed.png" aria-label="Show installed view">
+              <img src="assets/mtb-installed.png" alt="" />
+            </button>
+            <button class="thumb" data-image="assets/mtb-promo-rider.png" aria-label="Show riding campaign view">
+              <img src="assets/mtb-promo-rider.png" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <div class="product-panel">
+          <p class="eyebrow">MTB Series</p>
+          <h2 data-product-name>Rerace MTB Mass Damper</h2>
+          <p class="product-copy">
+            A compact tuned mass system designed to reduce unwanted vibration and
+            stabilize front-end feedback across rough terrain, high-speed chatter,
+            and repeated impacts.
+          </p>
+
+          <div class="price-row">
+            <span id="productPrice">$199</span>
+            <small>USD, starting price based on material and category</small>
+          </div>
+
+          <form id="productForm" class="config-form">
+            <fieldset>
+              <legend>Category</legend>
+              <div class="segmented">
+                <label><input type="radio" name="category" value="Non-adjustable" checked /> Non-adjustable</label>
+                <label><input type="radio" name="category" value="Adjustable" /> Adjustable</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Material</legend>
+              <div class="option-grid">
+                <label><input type="radio" name="material" value="Carbon fiber" checked /> Carbon fiber</label>
+                <label><input type="radio" name="material" value="Aluminum" /> Aluminum</label>
+              </div>
+            </fieldset>
+
+            <fieldset id="fitment">
+              <legend>Mount diameter</legend>
+              <div class="option-grid mount-grid">
+                <label><input type="radio" name="mount" value="31.8 mm" checked /> 31.8 mm</label>
+                <label><input type="radio" name="mount" value="35 mm" /> 35 mm</label>
+                <label><input type="radio" name="mount" value="Custom" /> Custom</label>
+              </div>
+            </fieldset>
+
+            <label class="field-label" for="finish">Finish</label>
+            <select id="finish" name="finish">
+              <option>Black anodized / carbon</option>
+              <option>Stealth black prototype</option>
+              <option>Custom race engraving</option>
+            </select>
+
+            <label class="field-label" for="quantity">Quantity</label>
+            <input id="quantity" name="quantity" type="number" min="1" max="10" value="1" />
+
+            <button class="button primary add-cart" type="submit">Add to Cart</button>
+          </form>
+
+          <div class="spec-list">
+            <div><span>Material</span><strong>Carbon fiber / Aluminum</strong></div>
+            <div><span>Mount</span><strong>CNC aluminum clamp</strong></div>
+            <div><span>Categories</span><strong>Adjustable / Non-adjustable</strong></div>
+            <div><span>Starting price</span><strong>Aluminum from $149</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="technology" class="section tech-section">
+        <div class="section-heading">
+          <p class="eyebrow">Engineering Notes</p>
+          <h2>Built for controlled motion, not decoration.</h2>
+        </div>
+        <div class="tech-grid">
+          <article>
+            <span class="tech-kicker">Reduce</span>
+            <h3>High-frequency vibration</h3>
+            <p>Designed to reduce high-frequency vibration and trail chatter, with campaign testing targeting up to 10% reduction.</p>
+          </article>
+          <article>
+            <span class="tech-kicker">Improve</span>
+            <h3>Control and stability</h3>
+            <p>The headset-mounted system helps the bike feel more composed when the front end is loaded through rough terrain.</p>
+          </article>
+          <article>
+            <span class="tech-kicker">Ride</span>
+            <h3>Faster, longer, stronger</h3>
+            <p>Less fatigue and more confidence let riders stay focused across repeated impacts and high-speed sections.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section install-section">
+        <div class="install-copy">
+          <p class="eyebrow">Installed View</p>
+          <h2>Designed around the headset, built for the trail.</h2>
+          <p>
+            The MTB version mounts at the cockpit area to keep the damper compact,
+            visible, and closely tied to rider feedback through the front end.
+          </p>
+        </div>
+        <img src="assets/mtb-installed.png" alt="Rerace MTB Mass Damper installed on a mountain bike headset" />
+      </section>
+
+      <section id="motorcycle" class="section motorcycle-section">
+        <div class="motorcycle-poster">
+          <img src="assets/motorcycle-promo.png" alt="Rerace Motorcycles Mass Damper campaign poster" />
+        </div>
+        <div class="motorcycle-copy">
+          <p class="eyebrow">Motorcycle Series</p>
+          <h2>Stay stable. Ride faster. Be unstoppable.</h2>
+          <p>
+            Rerace Motorcycles Mass Damper is built for riders who need calmer
+            handlebars, sharper cornering confidence, reduced chassis vibration,
+            and faster damping response at speed.
+          </p>
+          <div class="moto-feature-list">
+            <div><strong>Improve stability</strong><span>Reduces handlebar shake and instability at high speed.</span></div>
+            <div><strong>Enhanced cornering</strong><span>Increases control and confidence in every turn.</span></div>
+            <div><strong>Reduce vibration</strong><span>Minimizes chassis and handlebar vibrations.</span></div>
+            <div><strong>Adjustable damping</strong><span>Precision tuning to match riding style and needs.</span></div>
+          </div>
+          <a class="button secondary" href="#checkout">Request Motorcycle Preorder</a>
+        </div>
+      </section>
+
+      <section id="admin" class="section admin-section">
+        <div class="section-heading">
+          <p class="eyebrow">Store Admin</p>
+          <h2>Manage the launch product.</h2>
+          <p>
+            This demo admin area stores changes in the browser. A production
+            ecommerce build should connect this screen to authentication, a product
+            database, inventory, and order management.
+          </p>
+        </div>
+        <form id="adminForm" class="checkout-form">
+          <div class="form-grid">
+            <label>Product name<input required name="adminName" value="Rerace MTB Mass Damper" /></label>
+            <label>Default display price USD<input required name="adminPrice" type="number" min="1" value="199" /></label>
+            <label>Inventory status
+              <select name="adminStatus">
+                <option>In stock</option>
+                <option>Preorder</option>
+                <option>Made to order</option>
+              </select>
+            </label>
+            <label>Featured platform
+              <select name="adminPlatform">
+                <option>MTB</option>
+                <option>Motorcycle</option>
+                <option>Automotive</option>
+              </select>
+            </label>
+          </div>
+          <button class="button secondary" type="submit">Update Product</button>
+          <p id="adminMessage" class="order-message" role="status"></p>
+        </form>
+      </section>
+
+      <section id="checkout" class="section checkout-section">
+        <div class="section-heading">
+          <p class="eyebrow">Secure Checkout</p>
+          <h2>Ready for real payment integration.</h2>
+          <p>
+            This checkout flow captures customer and shipping information. Connect it
+            to Stripe, PayPal, ECPay, NewebPay, or Shopify checkout when your merchant
+            account is ready.
+          </p>
+        </div>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-grid">
+            <label>Full name<input required name="name" autocomplete="name" /></label>
+            <label>Email<input required type="email" name="email" autocomplete="email" /></label>
+            <label>Phone<input required name="phone" autocomplete="tel" /></label>
+            <label>Country<input required name="country" autocomplete="country-name" /></label>
+            <label class="wide">Shipping address<input required name="address" autocomplete="street-address" /></label>
+            <label>Payment method
+              <select name="payment">
+                <option>Credit card via Stripe</option>
+                <option>PayPal</option>
+                <option>ECPay / Green World</option>
+                <option>NewebPay</option>
+              </select>
+            </label>
+          </div>
+          <button class="button primary" type="submit">Create Order</button>
+          <p id="orderMessage" class="order-message" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Cart</h2>
+        <button class="icon-button cart-close" type="button" aria-label="Close cart">x</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div><span>Subtotal</span><strong id="cartSubtotal">$0</strong></div>
+        <a class="button primary" href="#checkout">Checkout</a>
+      </div>
+    </aside>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <footer class="site-footer">
+      <span class="footer-brand">
+        <img src="assets/rerace-logo.jpg" alt="Rerace Performance logo" />
+        <strong>Rerace Performance</strong>
+      </span>
+      <span>Mass damper systems for machines that move fast and stay composed.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
